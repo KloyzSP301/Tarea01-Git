@@ -1,4 +1,4 @@
-\# Mi Proyecto Web
+# Mi Proyecto Web
 
 
 
@@ -6,21 +6,21 @@ Proyecto realizado para la tarea de control de versiones con Git y GitHub de seg
 
 
 
-\## Índice
+## Índice
 
 
 
-\- \[Instalación](#instalación)
+- [Instalación](#instalación)
 
-\- \[Estructura](#estructura)
+- [Estructura](#estructura)
 
-\- \[Mejoras](#mejoras)
+- [Mejoras](#mejoras)
 
-\- \[Control de versiones](#control-de-versiones)
+- [Control de versiones](#control-de-versiones)
 
 
 
-\## Instalación
+## Instalación
 
 
 
@@ -40,23 +40,23 @@ No es necesario instalar ningún servidor web.
 
 
 
-\## Estructura
+## Estructura
 
 
 
-\- index.html: página principal del proyecto.
+- index.html: página principal del proyecto.
 
-\- .gitignore: archivo que excluye la carpeta .vscode del repositorio.
+- .gitignore: archivo que excluye la carpeta .vscode del repositorio.
 
-\- README.md: documentación del proyecto.
-
-
-
-\## Mejoras
+- README.md: documentación del proyecto.
 
 
 
-\### Tabla de información
+## Mejoras
+
+
+
+### Tabla de información
 
 
 
@@ -64,7 +64,7 @@ He añadido una tabla con tres módulos de segundo de ASIR. Esta mejora se ha re
 
 
 
-\### Formulario de contacto
+### Formulario de contacto
 
 
 
@@ -76,7 +76,7 @@ Las dos mejoras se han incorporado a main mediante Pull Requests.
 
 
 
-\## Control de versiones
+## Control de versiones
 
 
 
